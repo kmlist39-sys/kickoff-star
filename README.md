@@ -39,6 +39,19 @@
 </details>
 
 <details>
+<summary>선수 8명의 얼굴과 전신을 45°씩 돌려 보기</summary>
+
+키 169~197cm의 선수 여덟 명을 0.13.1에서 촬영했습니다. 왼쪽부터 45°씩 돌아갑니다. 같은 줄에 같은 선수가 있고, 전신은 카메라 거리를 고정했습니다.
+
+[얼굴 크게 보기](guide/headshots.webp)　·　[전신과 유니폼 크게 보기](guide/kits.webp)
+
+![남자 선수의 얼굴형 8종과 각도별 헤어](guide/headshots.webp)
+
+![같은 거리에서 여덟 방향으로 본 유니폼, 등판과 전신](guide/kits.webp)
+
+</details>
+
+<details>
 <summary>선수별 헤어와 장비 바꾸기</summary>
 
 선수 정보의 **스타일**에서 헤어스타일, 머리색, 축구화, 손목 밴드와 스포츠 안경을 바꿀 수 있습니다.
