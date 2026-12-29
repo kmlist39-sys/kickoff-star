@@ -6,24 +6,56 @@
 
 [경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/)　·　[테스트 빌드](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.12.0 설치
+## 0.13.0 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 296 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
-| Windows x64 | [ZIP · 271 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
+| Android 7 이상 | [APK · 298 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
+| Windows x64 | [ZIP · 270 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.0/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.0/KickoffStar-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.12.0)를 함께 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.0/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.13.0)를 함께 제공합니다.
 
 기존 저장을 유지하려면 구버전을 삭제하지 말고 같은 서명의 새 버전을 덮어 설치하세요. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다. 설치 파일은 위 표나 Releases에서 받으세요.
+
+## 0.13.0에서 달라진 점
+
+**경기 템포**가 3% 느려졌습니다. 선수 움직임, 패스, 슛, 공의 튀는 타이밍과 리플레이가 함께 조정됩니다. 급하게 방향을 바꿀 때는 발끝으로 잔디를 짚고, 공을 받을 때는 디딤발에서 자연스럽게 힘을 뺍니다.
+
+**선수 정보 → 3D 유니폼 → 얼굴**에서 선수를 확대하고 **360° 회전**을 누르세요. 다시 누르거나 손으로 끌면 원하는 각도에서 멈춥니다. 구단 운영의 유니폼 화면에서는 전신도 볼 수 있습니다. 머리와 턱, 목을 잇는 곡면을 다시 만들고 어깨와 소매를 연결했습니다. 가슴, 골반, 허벅지와 종아리의 비례도 조정했습니다.
+
+![공격수의 얼굴, 전신과 유니폼 뒷면을 한눈에 보는 게임 모델](guide/rotation.webp)
+
+<details>
+<summary>선수별 헤어와 장비 바꾸기</summary>
+
+선수 정보의 **스타일**에서 헤어스타일, 머리색, 축구화, 손목 밴드와 스포츠 안경을 바꿀 수 있습니다.
+
+![선수 얼굴과 헤어스타일을 확대해 보는 화면](guide/style.webp)
+
+</details>
+
+### 스타 모의 충전
+
+커리어 화면의 **스타 옆 ＋** 또는 **카드팩 → 스타 충전**을 누릅니다. 상품을 선택하고 변경될 잔액을 확인한 뒤 **모의 결제하기**를 누르세요. **실제 청구액은 0원**입니다.
+
+| 스타 | 표시 가격 |
+| ---: | ---: |
+| 100 | 2,900원 |
+| 300 | 5,900원 |
+| 2,000 | 19,900원 |
+| 5,000 | 39,900원 |
+
+충전한 스타는 현재 구단에만 지급되며 충전 내역에는 최근 5건이 표시됩니다. 카드팩은 별도로 선택해 열 수 있습니다. 취소하면 잔액이 그대로 유지됩니다.
+
+![스타 지급량과 표시 가격, 실제 청구액 0원 안내](guide/stars.webp)
 
 ## 첫 온라인 경기
 
 1. Android 또는 Windows에서 **온라인 대전**을 엽니다. 창단 전에는 대여 구단인 해온 FC로 바로 출전할 수 있습니다.
 2. 친구와 하려면 한 명은 **친구 방 만들기**, 다른 한 명은 **코드로 입장**을 누릅니다. 방에 표시된 숫자 여섯 자리를 입력하세요. 다른 상대를 찾으려면 **빠른 대전**을 누릅니다.
-3. 홈은 오른쪽, 원정은 왼쪽 골문을 노리세요. 전후반은 각각 45초입니다. 경기 중 메뉴를 열어도 시간은 흐릅니다. 종료 후 두 사람 모두 **재대결**을 선택하면 두 팀이 번갈아 먼저 킥오프합니다.
+3. 홈은 오른쪽, 원정은 왼쪽 골문을 노리세요. 전후반은 경기 시간으로 각 45초입니다. 경기 중 메뉴를 열어도 시간은 흐릅니다. 종료 후 두 사람 모두 **재대결**을 선택하면 두 팀이 번갈아 먼저 킥오프합니다.
 
 ![선발 11명과 전력 비교, 빠른 대전 및 친구 방이 보이는 온라인 로비](guide/lounge.webp)
 
