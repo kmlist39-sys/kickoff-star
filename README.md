@@ -6,6 +6,19 @@
 
 [경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/)　·　[테스트 빌드](https://github.com/kmlist39-sys/kickoff-star/releases)
 
+## 0.12.0 설치
+
+| 기기 | 다운로드 | 실행 방법 |
+| --- | --- | --- |
+| Android 7 이상 | [APK · 296 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
+| Windows x64 | [ZIP · 271 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
+
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/KickoffStar-Test.apk)
+
+휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.12.0/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.12.0)를 함께 제공합니다.
+
+기존 저장을 유지하려면 구버전을 삭제하지 말고 같은 서명의 새 버전을 덮어 설치하세요. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다. 설치 파일은 위 표나 Releases에서 받으세요.
+
 ## 첫 온라인 경기
 
 1. Android 또는 Windows에서 **온라인 대전**을 엽니다. 창단 전에는 대여 구단인 해온 FC로 바로 출전할 수 있습니다.
@@ -15,6 +28,19 @@
 ![선발 11명과 전력 비교, 빠른 대전 및 친구 방이 보이는 온라인 로비](guide/lounge.webp)
 
 **팀 OVR**은 선발 11명 각각의 여섯 능력치에 포지션 적합도와 체력을 반영한 뒤 평균을 낸 수치입니다. 다친 선수는 교체하고 골키퍼를 등록하세요. 빠른 대전에서는 비슷한 OVR의 구단부터 찾습니다. 온라인 친선전은 리그 순위와 자금, 선수 체력에 영향을 주지 않습니다.
+
+<details>
+<summary>팀 OVR과 선발 명단 읽는 법</summary>
+
+팀 OVR을 누르면 선발 전원의 기본 OVR, 체력, 포지션에 맞춰 조정한 능력치가 보입니다. 선수 이름을 누르고 좌우 화살표로 다음 선수의 정보를 확인할 수 있습니다.
+
+![팀 OVR 계산과 11명 비교](guide/rating.webp)
+
+포지션이 맞아도 체력이 줄면 전력이 떨어집니다. 예를 들어 기본 OVR 94인 선수가 주 포지션에서 체력 59%로 뛸 때는 5.33점을 뺍니다. 88.67을 반올림해 선발 명단에 89로 표시합니다.
+
+![남자 선수 카드와 여섯 능력치, 감점 내역](guide/player.webp)
+
+</details>
 
 ## 공을 넣는 세 가지 방법
 
