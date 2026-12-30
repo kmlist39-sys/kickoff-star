@@ -6,20 +6,32 @@
 
 [경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/)　·　[테스트 빌드](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.15.0 설치
+## 0.15.1 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 316 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
-| Windows x64 | [ZIP · 287 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.0/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
+| Android 7 이상 | [APK · 316 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.1/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
+| Windows x64 | [ZIP · 287 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.1/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.0/KickoffStar-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.1/KickoffStar-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.0/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.15.0)를 함께 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.15.1/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.15.1)를 함께 제공합니다.
 
 기존 저장을 유지하려면 구버전을 삭제하지 말고 같은 서명의 새 버전을 덮어 설치하세요. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다. 설치 파일은 위 표나 Releases에서 받으세요.
 
-## 0.15.0에서 달라진 점
+## 0.15.1에서 달라진 점
+
+홈에서 **재계약** 또는 **만료**를 누르면 기한이 5경기 이하인 선수가 표시됩니다. 한 명이면 재계약 창이 바로 열리고, 여러 명이면 만료 순서와 필요한 총액을 먼저 확인하세요. 다음 계약을 예약한 선수는 임박 명단에서 빠집니다.
+
+[재계약과 카드 강화 시연 영상 · 47초](https://kickoff-star.kmlist.chatgpt.site/#contracts)
+
+![만료 순서와 재계약 비용을 보여 주는 선수 명단](guide/contract-list.webp)
+
+- 킥오프 때 유효한 계약을 기준으로 연봉을 38회로 나눠 지급합니다. 마지막 경기도 포함하고 만료 후에는 지급을 멈춥니다. 영입할 때 표시되는 예상 급여도 같은 기준을 씁니다.
+- 온라인 이적시장에는 계약이 남은 선수만 등록할 수 있습니다. 계약이 끝난 카드는 먼저 재계약하세요.
+- 자동 연결 중 일시적으로 끊기면 중계를 유지하면서 양쪽 기기의 응답을 확인합니다. 두 기기 모두 안정되면 경기 중 한 번 직접 연결로 복귀합니다. 중계 전용 설정은 유지됩니다.
+
+## 2027 시즌 소개
 
 [새 시즌 화면과 한국어 중계 듣기](https://kickoff-star.kmlist.chatgpt.site/#season) · [스루패스와 로빙 스루](https://kickoff-star.kmlist.chatgpt.site/#controls)
 
