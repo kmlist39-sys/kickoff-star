@@ -6,42 +6,50 @@
 
 [경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/)　·　[테스트 빌드](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.13.1 설치
+## 0.14.0 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 298 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.1/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
-| Windows x64 | [ZIP · 270 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.1/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
+| Android 7 이상 | [APK · 300 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.14.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 테스트 앱을 설치합니다. |
+| Windows x64 | [ZIP · 275 MiB](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.14.0/KickoffStar-Windows.zip) | ZIP 전체를 한 폴더에 풀고 DLL 옆에 있는 `KickoffStar.exe`를 실행합니다. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.1/KickoffStar-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.14.0/KickoffStar-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.13.1/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.13.1)를 함께 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 누르면 Android 설치 파일을 받을 수 있습니다. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/releases/download/v0.14.0/SHA256SUMS.txt)과 [버전별 안내](https://github.com/kmlist39-sys/kickoff-star/releases/tag/v0.14.0)를 함께 제공합니다.
 
 기존 저장을 유지하려면 구버전을 삭제하지 말고 같은 서명의 새 버전을 덮어 설치하세요. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다. 설치 파일은 위 표나 Releases에서 받으세요.
 
-## 0.13.1에서 달라진 점
+## 0.14.0에서 달라진 점
 
-**하이라이트**에서 골 직전 패스와 슛을 각각 ‘연결 보기’와 ‘마무리 보기’로 돌려 볼 수 있습니다. 0.13.0에서 30fps 등 일부 화면 주기로 뛰면 터치 한 번이 기록에서 빠지던 문제를 수정했습니다. 새로 녹화되는 골부터 적용됩니다.
+**달리기와 방향 전환**　치고 나갈 때 상체가 먼저 기울고 뒤꿈치가 따라 올라옵니다. 공을 몰다가 꺾을 때는 디딤발 쪽으로 무게를 옮깁니다. 넓은 공간에서 뛰기 버튼을 빠르게 두 번 눌러 공을 길게 쳐 보세요.
+
+[달리기와 턴, 땅볼과 로빙 스루 영상 보기](https://kickoff-star.kmlist.chatgpt.site/#controls)
+
+![전력 질주와 발끝으로 밀어내는 동작](guide/run.webp)
+
+**첫 터치와 킥**　공을 받기 전 발과 어깨를 미리 돌립니다. 연습장의 **침투 패스**에서도 스루패스 버튼을 위로 밀면 로빙 스루, 길게 누르면 더 강한 패스가 나갑니다. 동료가 수비 라인을 넘기 전에 공을 보내세요.
+
+**공의 궤적**　강슛은 금색, 스루패스는 민트색, 로빙은 하늘색으로 짧은 꼬리가 생깁니다. 공이 카메라를 향해 날아올 때는 궤적이 공을 덮지 않도록 사라집니다. 골 장면은 **하이라이트 → 연결 보기**와 **마무리 보기**에서 다시 볼 수 있습니다.
 
 [선수별 회전 영상과 모의 결제 화면 보기](https://kickoff-star.kmlist.chatgpt.site/#studio)
 
 **경기 템포**는 0.12.0에 비해 3% 느려졌습니다. 선수 움직임, 패스, 슛, 공의 튀는 타이밍과 리플레이가 함께 조정됩니다. 급하게 방향을 바꿀 때는 발끝으로 잔디를 짚고, 공을 받을 때는 디딤발에서 자연스럽게 힘을 뺍니다.
 
-**선수 정보 → 3D 유니폼 → 얼굴**에서 선수를 확대하고 **360° 회전**을 누르세요. 다시 누르거나 손으로 끌면 원하는 각도에서 멈춥니다. 구단 운영의 유니폼 화면에서는 전신도 볼 수 있습니다. 머리와 턱, 목을 잇는 곡면을 다시 만들고 어깨와 소매를 연결했습니다. 가슴, 골반, 허벅지와 종아리의 비례도 조정했습니다.
+**선수 정보 → 3D 유니폼 → 얼굴**에서 선수를 확대하고 **360° 회전**을 누르세요. 다시 누르거나 손으로 끌면 원하는 각도에서 멈춥니다. 구단 운영의 유니폼 화면에서는 전신도 볼 수 있습니다. 뒤통수에서 목으로 이어지는 선과 턱 끝을 다듬고 귓바퀴를 다시 만들었습니다.
 
 ![공격수의 얼굴, 전신과 유니폼 뒷면을 한눈에 보는 게임 모델](guide/rotation.webp)
 
 <details>
-<summary>같은 카메라로 비교한 0.12.0과 0.13.1</summary>
+<summary>같은 카메라로 비교한 0.13.1과 0.14.0</summary>
 
-![같은 거리와 자세에서 본 오태경의 얼굴, 유니폼과 전신](guide/compare.webp)
+![같은 카메라에서 본 오태경의 턱선과 귀, 뒷머리와 목선](guide/compare.webp)
 
 </details>
 
 <details>
 <summary>선수 8명의 얼굴과 전신을 45°씩 돌려 보기</summary>
 
-키 169~197cm의 선수 여덟 명을 0.13.1에서 촬영했습니다. 왼쪽부터 45°씩 돌아갑니다. 같은 줄에 같은 선수가 있고, 전신은 카메라 거리를 고정했습니다.
+키 169~197cm의 선수 여덟 명을 0.14.0에서 촬영했습니다. 왼쪽부터 45°씩 돌아갑니다. 같은 줄에 같은 선수가 있고, 전신은 카메라 거리를 고정했습니다.
 
 [얼굴 크게 보기](guide/headshots.webp)　·　[전신과 유니폼 크게 보기](guide/kits.webp)
 
@@ -129,3 +137,7 @@
 - 커리어와 연습장은 오프라인에서도 이용할 수 있습니다. 저장 데이터는 기기에 보관됩니다. 광고와 유료 결제는 없습니다.
 
 ![득점한 선수를 축하하는 동료들](guide/goal.webp)
+
+## 동작 자료
+
+달리기와 정지, 방향 전환 및 킥은 [CMU Graphics Lab의 모션 캡처 자료](https://mocap.cs.cmu.edu/)에서 관절 움직임을 측정해 조정했습니다. 캡처 데이터베이스는 NSF EIA-0196217의 지원으로 제작되었습니다.
