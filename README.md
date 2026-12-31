@@ -2,7 +2,9 @@
 
 [![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
 
-[**▶ 골키퍼와 패스, 세부 능력치 · 40초**](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190)　[GitHub 영상](guide/FootballDay-Play19.mp4) · [한국어 자막](guide/FootballDay-Play19.ko.vtt)
+[**▶ 골키퍼와 패스, 30m 드리블 비교 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0191)　[GitHub 영상](guide/FootballDay-FieldTest.mp4) · [한국어 자막](guide/FootballDay-FieldTest.ko.vtt) · [안드로이드 화면과 테스트 기록](guide/FootballDay-FieldReport.md)
+
+[**▶ v0.19.0 실전 경기와 선방 재현 · 40초**](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190)　[GitHub 영상](guide/FootballDay-Play19.mp4) · [한국어 자막](guide/FootballDay-Play19.ko.vtt)
 
 [**▶ 안드로이드 15초**](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181)　[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4?v=0181)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
 
@@ -10,33 +12,33 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.19.0 설치
+## 0.19.1 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.0/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.1/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.0/FootballDay-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.1/FootballDay-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.19.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.0)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.19.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.1)도 제공합니다.
 
 기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. APK는 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
 
-Android 16의 GPU 가속 에뮬레이터에서 구단 기록과 경기 화면을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인은 두 기기 모두 v0.19.0으로 업데이트하세요.
+Android 16의 GPU 가속 에뮬레이터에서 빌드 33에서 34로 업데이트한 뒤 구단 기록과 경기 화면을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인은 두 기기 모두 v0.19.1으로 업데이트하세요.
 
-## 0.19.0에서 달라진 점
+## 0.19.1 · 빌드 34
 
 [경기 장면과 선수별 수치 살펴보기](https://kickoff-star.kmlist.chatgpt.site/#play)
 
-**라인업 → 선수 정보 → 세부 능력치**에서 여섯 능력치를 각각 네 항목으로 펼쳐 볼 수 있습니다. 같은 선수를 골라 최고 속도와 드리블 속도를 누르면 공이 없을 때와 있을 때의 예상 시속을 비교할 수 있습니다. 키는 카드의 신체 정보입니다. 점프력과 함께 헤딩 타점에 영향을 주고, 헤딩 능력은 공을 보내는 정확도에 관여합니다.
+**라인업 → 선수 정보 → 세부 능력치**에서 여섯 능력치를 각각 네 항목으로 펼쳐 볼 수 있습니다. 같은 선수를 골라 최고 속도와 드리블 속도를 누르면 공이 없을 때와 있을 때의 예상 시속과 30m 기록을 비교할 수 있습니다. 가속도에서는 정지 출발 5m, 헤딩에서는 타점과 슛 속도를 확인합니다. 키는 카드의 신체 정보입니다. 점프력과 함께 헤딩 타점에 영향을 주고, 헤딩 능력은 공을 보내는 정확도에 관여합니다.
 
 | 필드 선수 | 골키퍼 |
 |---|---|
 | [![최고 속도, 가속도와 드리블 속도 등 24개 항목](guide/attributes.webp)](guide/attributes.webp) | [![골키퍼의 반응 속도, 펀트, 위치 선정, 다이빙 범위 등 24개 항목](guide/keeper.webp)](guide/keeper.webp) |
 
-**골키퍼**가 슛을 준비할 때 무게중심을 낮춥니다. 가까운 낮은 슛에는 발을 뻗고, 손이 닿는 높은 공은 두 손으로 잡습니다. 몸을 날려도 간신히 닿는 코스에서는 한 손으로 옆으로 쳐냅니다. 착지 후 다시 일어서서 다음 슛에 대비합니다.
+**골키퍼**가 슛을 준비할 때 무게중심을 낮춥니다. 가까운 낮은 슛에는 발을 뻗고, 손이 닿는 높은 공은 두 손으로 잡습니다. 몸을 날려도 간신히 닿는 코스에서는 한 손으로 옆으로 쳐냅니다. 착지 후 다시 일어서서 다음 슛에 대비합니다. 다이빙 범위를 누르면 시간별 도달 거리가, 연속 선방을 누르면 자세 회복 시간이 나옵니다. 선방 뒤 위치가 갑자기 바뀌던 동작과 헤딩 직후 착지, 몸을 돌릴 때의 디딤발도 다듬었습니다.
 
 **패스**를 위로 밀어 크로스를 올리거나 **스루패스**를 위로 밀어 수비수 머리 위로 넘겨 보세요. 일반 경기에서 **전술 분석**을 열고 패스를 선택하면 실제 궤적과 최고점, 소요 시간을 볼 수 있습니다. 동료를 겨냥하지 않고 발이나 머리로 걷어낸 공은 패스 성공률에서 제외합니다.
 
