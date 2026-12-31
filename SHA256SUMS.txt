@@ -1,2 +1,1 @@
-ef416bae300dfd994ffbcf3418fdfb84fb58b1d2cf747450faeacdb93968775c  FootballDay-Test.apk
-2d40e4ee824e8156b63beb6b62bb904ae26ef49d1a0ed00efa082b2f6405b5e2  FootballDay-Windows.zip
+0e0ea0058e2750dcde5de8062f9a1b04a88ef2efc57f8836d92654482243e8b4  FootballDay-Test.apk
