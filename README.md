@@ -2,7 +2,7 @@
 
 [![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
 
-[**▶ 골키퍼와 패스, 30m 드리블 비교 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0191)　[GitHub 영상](guide/FootballDay-FieldTest.mp4) · [한국어 자막](guide/FootballDay-FieldTest.ko.vtt) · [안드로이드 화면과 테스트 기록](guide/FootballDay-FieldReport.md)
+[**▶ 골키퍼와 패스, 30m 드리블 비교 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0192)　[GitHub 영상](guide/FootballDay-FieldTest.mp4) · [한국어 자막](guide/FootballDay-FieldTest.ko.vtt) · [안드로이드 화면과 테스트 기록](guide/FootballDay-FieldReport.md)
 
 [**▶ v0.19.0 실전 경기와 선방 재현 · 40초**](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190)　[GitHub 영상](guide/FootballDay-Play19.mp4) · [한국어 자막](guide/FootballDay-Play19.ko.vtt)
 
@@ -12,23 +12,25 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.2) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.19.1 설치
+## 0.19.2 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.1/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.2/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.1/FootballDay-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.2/FootballDay-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.19.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.1)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.19.2/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.19.2)도 제공합니다.
 
 기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. APK는 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
 
-Android 16의 GPU 가속 에뮬레이터에서 빌드 33에서 34로 업데이트한 뒤 구단 기록과 경기 화면을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인은 두 기기 모두 v0.19.1으로 업데이트하세요.
+Android 16의 GPU 가속 에뮬레이터에서 빌드 34에서 35로 업데이트한 뒤 구단 기록과 경기 화면을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인 대전에서 양쪽 모두 같은 새 동작을 보려면 두 기기를 v0.19.2로 업데이트하세요.
 
-## 0.19.1 · 빌드 34
+## 0.19.2 · 빌드 35
+
+골키퍼가 쳐낼 때는 공 쪽 손바닥을 펴고 반대팔을 어깨 옆으로 열어 균형을 잡습니다. 두 번째 슛이 오면 직전의 손 위치에서 이어서 반응합니다. [30초 비교 영상](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0192)의 첫 장면에서 확인할 수 있습니다.
 
 [경기 장면과 선수별 수치 살펴보기](https://kickoff-star.kmlist.chatgpt.site/#play)
 
