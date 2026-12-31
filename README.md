@@ -4,26 +4,43 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.16.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.17.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.16.0 설치
+## 0.17.0 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 337 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.16.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
-| Windows x64 | [ZIP · 305 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.16.0/KickoffStar-Windows.zip) | 압축을 모두 풀고 DLL과 같은 폴더에서 `KickoffStar.exe`를 실행하세요. |
+| Android 7 이상 | [APK · 339 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.0/KickoffStar-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| Windows x64 | [ZIP · 307 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.0/KickoffStar-Windows.zip) | 압축을 모두 풀고 DLL과 같은 폴더에서 `KickoffStar.exe`를 실행하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.16.0/KickoffStar-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.0/KickoffStar-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.16.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.16.0)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.17.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.17.0)도 제공합니다.
 
 기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다.
 
-## 0.16.0에서 달라진 점
+## 0.17.0에서 달라진 점
 
-**경기와 리플레이가 직전 버전보다 3% 느려졌습니다.** 공은 화면에서 2% 작아졌습니다. 전후반에 각각 중단된 시간을 반영하고 진행 중인 슛과 페널티킥은 끝까지 처리합니다.
+**캐스터 캘런이 공격과 득점을 중계하고, 해설 홀든이 수비 뒷공간과 패스 타이밍을 짚습니다.** 한국어 중계 358개 중 캘런이 275개, 홀든이 83개를 맡았습니다. 전체 중계로 32경기를 자동 진행했을 때 캘런의 발화 시간이 약 74%였습니다. 경기 상황에 따라 비율이 달라집니다.
 
-[▶ 슬라이딩, 경고, 퇴장과 추가시간 골 · 48초](https://cdn.jsdelivr.net/gh/kmlist39-sys/kickoff-star@f1e2923/guide/KickoffStar-Referee16.mp4) · [▶ 한국어 중계가 있는 경기 · 40초](https://cdn.jsdelivr.net/gh/kmlist39-sys/kickoff-star@6529a8d/guide/KickoffStar-Play16.mp4) · [▶ 승부차기 · 38초](https://cdn.jsdelivr.net/gh/kmlist39-sys/kickoff-star@6529a8d/guide/KickoffStar-Cup16.mp4)
+[▶ 한국어 중계와 득점 3장면 · 48초](https://kickoff-star.kmlist.chatgpt.site/booth.mp4?v=0170) · [▶ 목소리만 듣기 · 10초](https://kickoff-star.kmlist.chatgpt.site/commentary.mp3?v=0170) · [한국어 자막 파일](guide/KickoffStar-Booth17.ko.srt)
+
+**연습장 → 골 세리머니**에서 14가지 동작을 연속으로 감상하거나 하나를 골라 반복해 보세요. 관중석에 귀를 기울이는 ‘함성 더 크게’, ‘승리의 화살’, ‘기타 슬라이딩’ 등 아홉 동작을 추가했습니다.
+
+[![골 세리머니 14종을 연습장에서 재생하는 화면](guide/celebrations.webp)](https://kickoff-star.kmlist.chatgpt.site/celebrations.mp4?v=0170)
+
+[▶ 골 세리머니 14종 · 42초](https://kickoff-star.kmlist.chatgpt.site/celebrations.mp4?v=0170) · [▶ 여섯 가지 공격 · 1분 31초](https://kickoff-star.kmlist.chatgpt.site/pitch.mp4?v=0170) · [▶ 태클, 판정과 추가시간 골 · 52초](https://kickoff-star.kmlist.chatgpt.site/referee.mp4?v=0170) · [▶ 승부차기 · 46초](https://kickoff-star.kmlist.chatgpt.site/pk.mp4?v=0170)
+
+<details>
+<summary>GitHub에서 영상과 음성 받기</summary>
+
+[캘런과 홀든의 득점 중계](guide/KickoffStar-Booth17.mp4) · [목소리 미리 듣기](guide/KickoffStar-Callan-Holden.mp3) · [골 세리머니](guide/KickoffStar-Celebrations17.mp4) · [여섯 가지 공격](guide/KickoffStar-Play17.mp4) · [판정](guide/KickoffStar-Referee17.mp4) · [승부차기](guide/KickoffStar-Cup17.mp4)
+
+</details>
+
+### 판정과 구단 운영
+
+전후반에 각각 중단된 시간을 반영하고 진행 중인 슛과 페널티킥은 끝까지 처리합니다.
 
 - 옆에서 공을 먼저 노리세요. 달리며 슬라이딩하면 더 멀리 뻗지만, 뒤에서 다리를 걸면 경고나 퇴장을 받을 수 있습니다.
 - 한 경기 경고 두 장으로 퇴장하거나 경고가 다섯 장 누적되면 한 경기 출장 정지입니다. 퇴장을 부른 두 경고를 누적에 다시 더하지 않습니다. 위험한 태클로 직접 퇴장한 선수는 세 경기, 결정적인 득점 기회 저지로 퇴장한 선수는 한 경기 동안 뛸 수 없습니다.
@@ -76,9 +93,9 @@
 
 ### 중계와 경기 조작
 
-[놀런과 에밋의 한국어 중계 들어보기 · 22초](https://cdn.jsdelivr.net/gh/kmlist39-sys/kickoff-star@6529a8d/guide/KickoffStar-Commentary.mp3)
+[캘런과 홀든의 한국어 중계 들어보기 · 약 10초](https://kickoff-star.kmlist.chatgpt.site/commentary.mp3?v=0170)
 
-설정에서 **한국어 중계**를 전체, 주요 장면, 끄기 중에서 선택하세요. 수비 지역에서 강하게 걷어낸 공의 높이와 거리를 줄였습니다. 공을 몰다 180° 방향을 바꿀 때 잠시 감속하고, 스루패스가 몸 뒤에서 오면 발을 바꿔 받습니다.
+설정에서 두 목소리를 미리 들어 보세요. **한국어 중계**를 전체, 주요 장면, 끄기 중에서 선택하세요. 수비 지역에서 강하게 걷어낸 공의 높이와 거리를 줄였습니다. 공을 몰다 180° 방향을 바꿀 때 잠시 감속하고, 스루패스가 몸 뒤에서 오면 발을 바꿔 받습니다.
 
 **달리기와 방향 전환**　치고 나갈 때 상체가 먼저 기울고 뒤꿈치가 따라 올라옵니다. 공을 몰다가 꺾을 때는 디딤발 쪽으로 무게를 옮깁니다. 넓은 공간에서 뛰기 버튼을 빠르게 두 번 눌러 공을 길게 쳐 보세요.
 
