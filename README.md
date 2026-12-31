@@ -2,30 +2,29 @@
 
 [![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
 
-[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4)
+[**▶ 안드로이드 15초**](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181)　[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4?v=0181)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
 
-[GitHub 가로 영상](guide/FootballDay-Online.mp4) · [세로 영상](guide/FootballDay-Online-Vertical.mp4) · [인트로](guide/FootballDay-Intro.mp4) · [한국어 자막](guide/FootballDay-Online.ko.vtt) · [로고](guide/FootballDay-Logo.png) · [앱 아이콘](guide/FootballDay-Icon.png)
+[GitHub 15초](guide/FootballDay-Android-15s.mp4) · [15초 자막](guide/FootballDay-Android-15s.ko.vtt) · [GitHub 가로 영상](guide/FootballDay-Online.mp4) · [세로 영상](guide/FootballDay-Online-Vertical.mp4) · [인트로](guide/FootballDay-Intro.mp4) · [한국어 자막](guide/FootballDay-Online.ko.vtt) · [로고](guide/FootballDay-Logo.png) · [앱 아이콘](guide/FootballDay-Icon.png)
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.18.0 설치
+## 0.18.1 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
-| Windows x64 | [ZIP · 323 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Windows.zip) | 압축을 모두 풀고 DLL과 같은 폴더에서 `FootballDay.exe`를 실행하세요. |
+| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.1/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.1/FootballDay-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.18.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.0)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.18.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.1)도 제공합니다.
 
-기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다.
+기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. APK는 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
 
-## 0.18.0에서 달라진 점
+## 0.18.1에서 달라진 점
 
-- 경기 속도를 직전 버전인 0.17.1보다 **2%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 새 버전끼리 온라인에서 만날 수 있습니다.
+- 경기 속도를 0.17.1보다 **2%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 새 버전끼리 온라인에서 만날 수 있습니다.
 - 라인업에서 [12가지 포메이션](https://kickoff-star.kmlist.chatgpt.site/#tactics)을 미리 보고 **전술 적용**을 누르세요. 이전 저장 데이터는 기존 포메이션을 유지합니다. 경기 중 바꾼 전술은 그 경기만 사용합니다.
 - 킥오프 스타에서 **풋볼데이 : 3D 온라인 축구**로 이름이 바뀌었습니다. 타이틀에서 새 인트로를 다시 볼 수 있습니다. Android에서 기존 앱을 삭제하지 않고 업데이트하면 구단을 이어서 플레이할 수 있습니다.
 
