@@ -1,27 +1,49 @@
-# 킥오프 스타 2027 PRO
+# 풋볼데이 : 3D 온라인 축구
 
-[![킥오프 스타 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
+[![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
+
+[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4)
+
+[GitHub 가로 영상](guide/FootballDay-Online.mp4) · [세로 영상](guide/FootballDay-Online-Vertical.mp4) · [인트로](guide/FootballDay-Intro.mp4) · [한국어 자막](guide/FootballDay-Online.ko.vtt) · [로고](guide/FootballDay-Logo.png) · [앱 아이콘](guide/FootballDay-Icon.png)
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.17.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[경기 영상과 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [테스트 파일](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.17.1 설치
+## 0.18.0 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 339 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.1/KickoffStar-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
-| Windows x64 | [ZIP · 307 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.1/KickoffStar-Windows.zip) | 압축을 모두 풀고 DLL과 같은 폴더에서 `KickoffStar.exe`를 실행하세요. |
+| Android 7 이상 | [APK · 351 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| Windows x64 | [ZIP · 323 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Windows.zip) | 압축을 모두 풀고 DLL과 같은 폴더에서 `FootballDay.exe`를 실행하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.17.1/KickoffStar-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.18.0/FootballDay-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.17.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.17.1)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.18.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.18.0)도 제공합니다.
 
 기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. Android는 디버그 서명, Windows는 코드 서명 전의 테스트 빌드입니다.
 
-## 0.17.1에서 달라진 점
+## 0.18.0에서 달라진 점
 
-원투패스와 박수 세리머니 중계에 섞인 짧은 전자음을 없앴습니다. Android에서 0.17.0을 사용 중이면 기존 앱을 그대로 두고 0.17.1을 설치하세요.
+- 경기 속도를 직전 버전인 0.17.1보다 **2%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 새 버전끼리 온라인에서 만날 수 있습니다.
+- 라인업에서 [12가지 포메이션](https://kickoff-star.kmlist.chatgpt.site/#tactics)을 미리 보고 **전술 적용**을 누르세요. 이전 저장 데이터는 기존 포메이션을 유지합니다. 경기 중 바꾼 전술은 그 경기만 사용합니다.
+- 킥오프 스타에서 **풋볼데이 : 3D 온라인 축구**로 이름이 바뀌었습니다. 타이틀에서 새 인트로를 다시 볼 수 있습니다. Android에서 기존 앱을 삭제하지 않고 업데이트하면 구단을 이어서 플레이할 수 있습니다.
+
+| 수비 구성 | 포메이션 |
+|---|---|
+| 3백 | 3-5-2, 3-4-3, 3-4-2-1 |
+| 4백 | 4-3-3, 4-4-2, 4-2-3-1, 4-1-4-1, 4-3-1-2, 4-2-2-2, 4-2-4 |
+| 5백 | 5-3-2, 5-4-1 |
+
+[![포메이션과 선발 11명을 미리 보는 전술판](guide/tactics.webp)](https://kickoff-star.kmlist.chatgpt.site/#tactics)
+
+### 무과금 구단 운영
+
+무료 보상만 쓴 96개 구단의 12시즌 모의 경기에서 96개 모두 1부에 진입했습니다. 1부 645시즌의 경기 직전 평균 팀 OVR은 **93.3**이었습니다. 영상은 한 구단의 기록을 편집한 예시입니다. 팩 추첨과 운영 방식에 따라 실제 결과는 달라집니다.
+
+[리그별 OVR과 재계약비](guide/FootballDay-FreePlay.md) · [총 1,152시즌 기록](guide/FootballDay-FreePlay.csv)
+
+### 한국어 중계와 세리머니
 
 **캐스터 캘런이 공격과 득점을 중계하고, 해설 홀든이 수비 뒷공간과 패스 타이밍을 짚습니다.** 한국어 중계 358개 중 캘런이 275개, 홀든이 83개를 맡았습니다. 전체 중계로 32경기를 자동 진행했을 때 캘런의 발화 시간이 약 74%였습니다. 경기 상황에 따라 비율이 달라집니다.
 
@@ -111,7 +133,7 @@
 
 [선수별 회전 영상과 모의 결제 화면 보기](https://kickoff-star.kmlist.chatgpt.site/#studio)
 
-**경기 템포**는 0.15.1에 비해 3% 느려졌습니다. 선수 움직임, 패스, 슛, 공의 튀는 타이밍과 리플레이가 함께 조정됩니다. 급하게 방향을 바꿀 때는 발끝으로 잔디를 짚고, 공을 받을 때는 디딤발에서 자연스럽게 힘을 뺍니다.
+**경기 템포**는 0.17.1에 비해 2% 느려졌습니다. 선수 움직임, 패스, 슛, 공의 튀는 타이밍과 리플레이가 함께 조정됩니다. 급하게 방향을 바꿀 때는 발끝으로 잔디를 짚고, 공을 받을 때는 디딤발에서 자연스럽게 힘을 뺍니다.
 
 **선수 정보 → 3D 유니폼 → 얼굴**에서 선수를 확대하고 **360° 회전**을 누르세요. 다시 누르거나 손으로 끌면 원하는 각도에서 멈춥니다. 구단 운영의 유니폼 화면에서는 전신도 볼 수 있습니다. 뒤통수에서 목으로 이어지는 선과 턱 끝을 다듬고 귓바퀴를 다시 만들었습니다.
 
@@ -176,7 +198,7 @@
 
 1. 같은 버전으로 타이틀 또는 홈 왼쪽 위의 **온라인**을 누릅니다. 구단이 없으면 대여 구단으로 시작하세요.
 2. 친구와 하려면 한 명은 **친구 방 만들기**, 다른 한 명은 **코드로 입장**을 누릅니다. 방에 표시된 숫자 여섯 자리를 입력하세요. 다른 상대를 찾으려면 **빠른 대전**을 누릅니다.
-3. 홈은 오른쪽, 원정은 왼쪽 골문을 노리세요. 전후반은 실제 시간으로 각각 약 49초이고, 추가시간과 중단 시간에 따라 더 길어집니다. 메뉴를 열어도 경기는 계속됩니다. 재대결은 양쪽 모두 동의해야 하고, 먼저 차는 팀이 바뀝니다.
+3. 홈은 오른쪽, 원정은 왼쪽 골문을 노리세요. 전후반은 실제 시간으로 각각 약 50초이고, 추가시간과 중단 시간에 따라 더 길어집니다. 메뉴를 열어도 경기는 계속됩니다. 재대결은 양쪽 모두 동의해야 하고, 먼저 차는 팀이 바뀝니다.
 
 ![선발 11명과 전력 비교, 빠른 대전 및 친구 방이 보이는 온라인 로비](guide/lounge.webp)
 
