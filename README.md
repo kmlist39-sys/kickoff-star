@@ -1,6 +1,6 @@
-# 풋볼데이 : 3D 온라인 축구 · v0.19.0
+# 풋볼데이 : 3D 온라인 축구 · v0.19.0 · 빌드 33
 
-[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [무과금 구단과 온라인 대전 영상](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181) · [세로 15초](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181) · [새 인트로](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
+[경기 변화 40초 영상](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190) · [설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [무과금 구단과 온라인 대전 영상](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181) · [세로 15초](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181) · [새 인트로](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
 
 | 플랫폼 | 테스트 파일 | 크기 |
 |---|---|---:|
@@ -11,7 +11,7 @@
 ## 새 버전에서 확인해 보세요
 
 - 라인업에서 선수 한 명을 선택하고 **선수 정보 → 세부 능력치**를 여세요. 필드 선수와 골키퍼가 각자 24개 항목을 사용합니다. 속도, 헤딩, 반응 속도 항목을 누르면 시속과 타점, 반응 시간을 비교할 수 있습니다.
-- **전술 분석**에서 패스를 누르면 실제로 이동한 궤적과 최고점, 소요 시간이 나옵니다. 크로스와 로빙 스루, 땅볼 스루를 비교해 보세요.
+- **전술 분석**에서 패스를 누르면 실제로 이동한 궤적과 최고점, 소요 시간이 나옵니다. 크로스와 로빙 스루, 땅볼 스루를 비교해 보세요. 걷어내기 탭에서는 발과 헤딩으로 걷어낸 공을 나눠 봅니다.
 - 골키퍼가 슛의 높이와 남은 시간에 따라 발을 뻗거나, 두 손으로 잡거나, 한 손으로 측면에 쳐냅니다.
 - 경기와 리플레이 속도를 0.17.1의 98%로 맞췄습니다. 게임 메뉴와 조작 입력은 그대로입니다.
 - 라인업에서 3백·4백·5백을 포함한 12가지 포메이션과 예상 선발을 비교한 뒤 전술을 적용할 수 있습니다.
@@ -26,5 +26,5 @@
 설치 링크는 각 조각을 순서대로 전송하고 이어받기를 지원합니다. 수동으로 합칠 경우 `artifacts` 안에서 해당 파일의 조각을 000부터 번호순으로 연결하세요. 개별 조각은 직접 실행할 수 없습니다.
 
 ```text
-ee10f968b2d66187e78aaca163240a72a96c99e94d79be2c3db0ce0c2681c92d  FootballDay-Test.apk
+49656607b145ffd4702ea4af413fbcc067768a68f25cbf9ef5e08b3facede71c  FootballDay-Test.apk
 ```
