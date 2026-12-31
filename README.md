@@ -1,14 +1,16 @@
-# 풋볼데이 : 3D 온라인 축구 · v0.19.1 · 빌드 34
+# 풋볼데이 : 3D 온라인 축구 · v0.19.2 · 빌드 35
 
-[경기 변화 40초 영상 · 0.19.0](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190) · [설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [무과금 구단과 온라인 대전 영상](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181) · [세로 15초](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181) · [새 인트로](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
+[골키퍼·드리블·패스 30초 비교](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0192) · [경기 변화 40초 영상 · 0.19.0](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190) · [설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [무과금 구단과 온라인 대전 영상](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0181) · [세로 15초](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0181) · [새 인트로](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0181)
 
 | 플랫폼 | 테스트 파일 | 크기 |
 |---|---|---:|
-| Android 7 이상 · ARM64 또는 x86-64 | [APK 받기](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.1/FootballDay-Test.apk) | 350.5 MB |
+| Android 7 이상 · ARM64 또는 x86-64 | [APK 받기](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.2/FootballDay-Test.apk) | 350.5 MB |
 
 기존 앱을 삭제하지 않고 업데이트하면 구단 기록이 이어집니다. 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
 
 ## 새 버전에서 확인해 보세요
+
+- 골키퍼가 높은 슛을 쳐낼 때 공 쪽 팔을 뻗고 반대팔을 몸 바깥쪽으로 열어 착지합니다. 근거리 슛에서는 직전 손목 위치부터 움직여 연속 동작을 부드럽게 연결합니다.
 
 - 라인업에서 선수 한 명을 선택하고 **선수 정보 → 세부 능력치**를 여세요. 필드 선수와 골키퍼가 각자 24개 항목을 사용합니다. **가속도**는 정지 출발 5m, **최고 속도와 드리블 속도**는 30m 예상 기록을 보여 줍니다. 헤딩을 누르면 점프 타점과 헤딩 슛 속도가 표시됩니다.
 - 골키퍼의 **다이빙 범위**에서는 슛이 도착하기까지 남은 시간에 따라 옆으로 얼마나 멀리 닿을지 확인합니다. **연속 선방**은 쳐낸 뒤 자세를 회복하는 시간입니다. 선방 뒤 착지와 헤딩 직후 움직임, 방향 전환 때 디딤발도 다듬었습니다.
@@ -16,7 +18,7 @@
 - 골키퍼가 슛의 높이와 남은 시간에 따라 발을 뻗거나, 두 손으로 잡거나, 한 손으로 측면에 쳐냅니다.
 - 경기와 리플레이 속도를 0.17.1의 98%로 맞췄습니다. 게임 메뉴와 조작 입력은 그대로입니다.
 - 라인업에서 3백·4백·5백을 포함한 12가지 포메이션과 예상 선발을 비교한 뒤 전술을 적용할 수 있습니다.
-- 온라인 대전은 같은 경기 규칙 25를 쓰는 0.19.0과 0.19.1에서 함께 할 수 있습니다. 친구 방이나 빠른 대전에서 새 전술로 경기할 수 있습니다.
+- 온라인 대전은 같은 경기 규칙 25를 쓰는 0.19.0부터 0.19.2까지에서 함께 할 수 있습니다. 친구 방이나 빠른 대전에서 새 전술로 경기할 수 있습니다.
 - 타이틀에서 인트로를 다시 볼 수 있습니다. 경기 중계는 캘런과 홀든이 맡습니다.
 
 안드로이드 16 에뮬레이터의 GPU 가속 모드에서 확인했습니다. SwiftShader로만 렌더링하는 환경에서는 화면이 비어 보일 수 있습니다.
@@ -27,5 +29,5 @@
 설치 링크는 각 조각을 순서대로 전송하고 이어받기를 지원합니다. 수동으로 합칠 경우 `artifacts` 안에서 해당 파일의 조각을 000부터 번호순으로 연결하세요. 개별 조각은 직접 실행할 수 없습니다.
 
 ```text
-0f9ee8ea09c44d156bfe0da67fc67e908cde3884373ccfc3a824152a65c8da46  FootballDay-Test.apk
+6ecfb8d617a2ec345278b904f15c290e99423246e9d7e5facc73583ebeaa5c06  FootballDay-Test.apk
 ```
