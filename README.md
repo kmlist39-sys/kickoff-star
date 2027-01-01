@@ -2,7 +2,7 @@
 
 [![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
 
-[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0200#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
+[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0201#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
 
 [**▶ 안드로이드 15초**](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0200)　[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0200)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4?v=0200)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0200)
 
@@ -10,29 +10,31 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 36](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.20.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 37](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.20.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.20.0 설치
+## 0.20.1 설치
 
 | 기기 | 다운로드 | 실행 방법 |
 | --- | --- | --- |
-| Android 7 이상 | [APK · 350.8 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.20.0/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| Android 7 이상 | [APK · 350.8 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.20.1/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.20.0/FootballDay-Test.apk)
+[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.20.1/FootballDay-Test.apk)
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.20.0/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.20.0)도 제공합니다.
+휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.20.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.20.1)도 제공합니다.
 
 기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. APK는 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
 
-Android 16 GPU 가속 에뮬레이터에서 빌드 35를 빌드 36으로 업데이트하고 저장된 구단과 경기 조작을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인 대전은 양쪽 모두 v0.20.0으로 업데이트하세요.
+Android 16 GPU 가속 에뮬레이터에서 빌드 35부터 36, 37 순서로 업데이트하고 저장된 구단과 경기 조작을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인 대전은 양쪽 모두 v0.20.1으로 업데이트하세요.
 
-## 0.20.0 · 빌드 36
+## 0.20.1 · 빌드 37
+
+온라인 대전 결과 화면에서 상대가 먼저 나가도 점수를 확인할 수 있도록 경기 종료 처리를 수정했습니다. 빌드 36을 설치했다면 기존 구단을 유지한 채 업데이트할 수 있습니다.
 
 **질주할 때는 공을 더 멀리 밀고, 방향을 크게 꺾으면 발을 디뎌 속도를 줄입니다.** 같은 선수로 출발 자세를 여덟 가지 바꿔 측정한 결과 180도 전환은 일반 드리블에서 평균 0.37초, 전력 질주에서 0.54초 걸렸습니다. 패스가 오기 전에 다음 방향을 잡아 첫 터치로 수비수를 따돌려 보세요.
 
 | 일반 드리블 · 입력 후 0.38초 | 전력 질주 · 입력 후 0.38초 |
 |---|---|
-| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0200#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0200#turn) |
+| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0201#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0201#turn) |
 
 **프리킥과 페널티킥**은 선수 뒤에서 골대를 터치해 조준합니다. 슛을 누른 채 힘을 모으고 민트색 구간에서 놓은 다음 차는 순간 좌우로 회전을 주세요. 크로스할 때 오른쪽을 유지하면 공이 오른쪽으로 나갔다가 왼쪽으로 휘어 들어옵니다.
 
@@ -62,7 +64,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 35를 빌드 36으로 업데�
 
 ### 포메이션과 경기 속도
 
-- 직전 버전의 경기 속도에서 **3%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 경기 규칙 26을 사용하는 상대와 대전합니다.
+- v0.19.2의 경기 속도를 **3%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 경기 규칙 26을 사용하는 상대와 대전합니다.
 - 라인업에서 [12가지 포메이션](https://kickoff-star.kmlist.chatgpt.site/#tactics)을 미리 보고 **전술 적용**을 누르세요. 이전 저장 데이터는 기존 포메이션을 유지합니다. 경기 중 바꾼 전술은 그 경기만 사용합니다.
 - 킥오프 스타에서 **풋볼데이 : 3D 온라인 축구**로 이름이 바뀌었습니다. 타이틀에서 새 인트로를 다시 볼 수 있습니다. Android에서 기존 앱을 삭제하지 않고 업데이트하면 구단을 이어서 플레이할 수 있습니다.
 
@@ -149,7 +151,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 35를 빌드 36으로 업데�
 
 **달리기와 방향 전환**　치고 나갈 때 상체가 먼저 기울고 뒤꿈치가 따라 올라옵니다. 공을 몰다가 꺾을 때는 디딤발 쪽으로 무게를 옮깁니다. 넓은 공간에서 뛰기 버튼을 빠르게 두 번 눌러 공을 길게 쳐 보세요.
 
-[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0200#turn)
+[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0201#turn)
 
 ![방향을 바꾸기 전 전력 질주](guide/sprint0.webp)
 
