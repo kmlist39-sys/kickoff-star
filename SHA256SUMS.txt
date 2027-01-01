@@ -1,2 +1,3 @@
+e653912630b8cca36752f31a13c9f456a6ebcd236d12b6c77f6605f3087b0cc7  FootballDay-Test.apk
 76f562de72c3adfc795819d902839cd15fac0794283900bac84c7d139042cd2b  KickoffStar-Test.apk
 4960e0bfb90722c26da30090c741cea3f469d717eb8d96c12bab74ab67e1e4ef  KickoffStar-Windows.zip

@@ -1,12 +1,8 @@
 # 풋볼데이 : 3D 온라인 축구 · 경기 테스트 v0.19.2
 
-[안드로이드 빌드 35](https://kickoff-star.kmlist.chatgpt.site/download/v0.19.2/FootballDay-Test.apk) · [능력치와 패스 장면 9개 비교](https://kickoff-star.kmlist.chatgpt.site/#play) · [경기와 선방 재현 영상 40초 · v0.19.0](https://kickoff-star.kmlist.chatgpt.site/fd-play19.mp4?v=0190)
+[최신 버전의 조작과 측정 결과](FootballDay-Gameplay.md) · [안드로이드 설치](https://kickoff-star.kmlist.chatgpt.site/)
 
-## 30초로 보는 골키퍼와 패스, 드리블
-
-[![다이빙으로 공을 옆으로 쳐내는 골키퍼](field-test.webp)](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0192)
-
-[비교 영상 재생](https://kickoff-star.kmlist.chatgpt.site/fd-field.mp4?v=0192) · [GitHub 영상](FootballDay-FieldTest.mp4) · [한국어 중계 자막](FootballDay-FieldTest.ko.vtt)
+![다이빙 선방](field-test.webp)
 
 풋볼데이 v0.19.2의 경기 엔진으로 촬영했습니다. 선방은 같은 조건으로 슛을 반복하는 시험 장면이고, 패스와 헤딩은 연습장 플레이입니다. 촬영용 카메라와 분석선, 초시계는 영상에만 보입니다.
 
