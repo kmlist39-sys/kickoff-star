@@ -1,10 +1,10 @@
 # 풋볼데이 : 3D 온라인 축구
 
-[![풋볼데이 0.23.1 경기 리플레이](guide/match23.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0231#highlights)
+[![몸을 날려 한 손으로 쳐내는 골키퍼](guide/play24.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#highlights)
 
-[**선수 360° 돌려보기**](https://kickoff-star.kmlist.chatgpt.site/?v=0231#player360) · [**경기 장면 6개 골라 보기 · 42초**](https://kickoff-star.kmlist.chatgpt.site/?v=0231#highlights) · [720p 영상](https://kickoff-star.kmlist.chatgpt.site/fd-match.mp4?v=0231) · [1080p 영상](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.1/FootballDay-Match-023.mp4) · [한국어 자막](https://github.com/kmlist39-sys/kickoff-star/blob/main/guide/FootballDay-Match-023.ko.vtt)
+[**경기 영상 · 40초**](https://kickoff-star.kmlist.chatgpt.site/?v=0240#highlights) · [바로 재생 · 720p](https://kickoff-star.kmlist.chatgpt.site/fd-play-024.mp4?v=0240) · [GitHub 바로 보기 · 540p](https://github.com/kmlist39-sys/kickoff-star/raw/refs/heads/builds/v0.24.0/FootballDay-Play-024.mp4) · [고화질 · 900p](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Play-024.mp4) · [한국어 자막](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.24.0/FootballDay-Play-024.ko.vtt) · [선수 360° 돌려보기](https://kickoff-star.kmlist.chatgpt.site/?v=0240#player360)
 
-[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0231#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
+[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0240#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
 
 [**▶ 안드로이드 15초**](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0200)　[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0200)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4?v=0200)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0200)
 
@@ -12,37 +12,54 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 42](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.23.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 43](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.24.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
 ## 안드로이드 설치
 
-| [일반판 APK · 354 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.1/FootballDay-Test.apk) | [Lite 저사양판 APK · 323 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.1/FootballDay-Lite.apk) |
+| [일반판 APK · 354 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Test.apk) | [Lite 저사양판 APK · 324 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Lite.apk) |
 |:---:|:---:|
-| [<img alt="일반판 QR" src="guide/android.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.1/FootballDay-Test.apk) | [<img alt="Lite판 QR" src="guide/lite.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.1/FootballDay-Lite.apk) |
+| [<img alt="일반판 QR" src="guide/android.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Test.apk) | [<img alt="Lite판 QR" src="guide/lite.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Lite.apk) |
 | 근접 장면의 머리카락과 유니폼을 세밀하게 표현합니다. | 가벼운 선수 모델을 사용하고 저사양 설정으로 시작합니다. |
 
 안드로이드 7 이상, ARM64 또는 x86-64용입니다. **둘 중 하나를 골라 기존 앱 위에 설치하세요.** 두 버전은 구단을 공유합니다. 앱을 삭제하면 구단 기록이 사라질 수 있습니다. 환경 설정에서 화질을 바꿀 수 있고 경기 규칙은 같습니다. 디버그 서명한 테스트 빌드이며 모든 구입은 모의 결제입니다.
 
-Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로 업데이트한 뒤 구단과 백업을 확인했습니다. 같은 기기에서 한 판씩 약 1분 동안 측정한 평균은 일반판 59.3fps, Lite판 59.7fps였습니다. 데스크톱 GPU로 구동한 가상 기기 기준입니다. 다른 작업을 동시에 실행한 시험에서는 일반판에 긴 프레임이 관찰됐습니다. 실제 휴대폰에서의 성능은 기기와 환경에 따라 달라집니다.
+Android 16 에뮬레이터에서 이전 버전의 구단 세이브와 백업을 확인했습니다. 첫 킥을 포함해 일반판과 Lite판을 각각 약 2분씩 따로 실행한 결과 평균 58.6fps와 59.5fps를 기록했습니다. 기기 초기 설정과 다른 앱 최적화 중에는 일반판 평균이 40.9fps였습니다. 실제 휴대폰에서는 기종과 설정에 따라 성능이 달라집니다.
 
-[파일 확인용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.23.1/SHA256SUMS.txt) · [연결과 설치 안내](https://kickoff-star.kmlist.chatgpt.site/?v=0231#install)
+[파일 확인용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.24.0/SHA256SUMS.txt) · [연결과 설치 안내](https://kickoff-star.kmlist.chatgpt.site/?v=0240#install)
 
-## 0.23.1 · 빌드 42
+## 0.24.0 · 빌드 43
 
-- **첫 대전**　한쪽에서 처음 경기장을 불러오는 동안 다른 쪽이 먼저 방을 나가는 문제를 고쳤습니다. 두 기기 모두 카운트다운을 마쳐야 경기가 시작됩니다.
-- **선수와 동작**　어깨와 가슴에서 허리로 이어지는 선, 허벅지와 종아리, 유니폼의 핏을 조정했습니다. 선수의 키와 신체 능력, 포지션에 따라 체형이 달라집니다. 골 세리머니에서는 양손이 만날 때 어깨와 팔꿈치, 손목이 함께 움직입니다.
-- **공과 골문**　속도에 따른 공기 저항과 회전, 착지 후 마찰을 계산합니다. 높은 공을 받을 때 어깨를 먼저 열고, 골키퍼가 몸을 던질 때 양손으로 공을 감쌉니다. 빠른 슛이 골대를 스치면 닿은 지점에 따라 다른 방향으로 튑니다.
-- **경기장**　빛을 등진 선수의 윤곽과 유니폼 주름, 머리카락, 잔디와 관중석을 다듬었습니다. 기기 부하가 높아지면 3D 해상도를 먼저 조절합니다. 스코어와 조작 버튼의 해상도는 유지됩니다.
+- **마르세유 턴**을 연습하려면 측면에서 공을 몰고 속도를 올리세요. 공이 발 앞에 있을 때 **회전 턴**을 누르고 빠져나갈 쪽으로 스틱을 기울입니다. 한쪽 발바닥으로 공을 끌어당긴 뒤 반대쪽 발로 밀고 나갑니다. 천천히 걸을 때는 기존 페인트 동작이 나옵니다. 키보드는 E, 패드는 RB입니다.
+- **골키퍼**가 빠른 슛을 한 손으로 쳐내거나, 높은 공을 한 주먹 또는 양 주먹으로 걷어냅니다. 공을 놓친 순간부터 다시 슛할 수 있습니다. 몸을 날린 뒤 옆으로 착지해 무릎과 발을 딛고 일어나므로 바로 일어서지 못합니다.
+- **프리킥**에서는 카메라가 위쪽에서 키커 뒤로 내려갑니다. 슛, 패스, 크로스 중 하나를 고르세요. 공에 발이 닿은 뒤에는 슛과 선방을 따라가다 원래 시점으로 돌아옵니다.
+- **골킥**에서는 공이 선 밖으로 나가고 골키퍼가 착지하는 모습까지 보여 줍니다. 골키퍼 뒤에서 패스로 짧게 연결하거나 멀리 보낼 수 있습니다. 도움닫기 후 발이 닿을 때 공이 출발합니다.
+- **오프사이드**는 동료가 공을 찬 순간의 위치를 기록합니다. 미리 나간 선수가 공을 건드리거나 경합에 뛰어들거나 골키퍼의 시야를 막으면 간접 프리킥이 주어집니다. 선방이나 골대에 맞은 공을 다시 차는 경우도 확인합니다. 골킥·스로인·코너킥을 바로 받는 선수는 제외합니다. 게임에서는 선수 중심점과 16cm의 허용 범위를 사용합니다. [IFAB 오프사이드](https://www.theifab.com/laws/latest/offside/)와 [프리킥](https://www.theifab.com/laws/latest/free-kicks/) 규정을 참고했습니다.
+
+[![선수 뒤에서 본 골킥의 도움닫기](guide/goal24.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#highlights)
+
+### 스타와 회복권
+
+경기, 훈련, 도전 과제, 연승과 시즌 성적으로 스타를 얻을 수 없습니다. 새 구단에는 창단할 때 스타 420개가 한 번 지급됩니다. 기존 구단의 잔액과 보유 아이템은 유지됩니다. 무료 팩에서 영입을 포기해도 스타는 늘지 않습니다. 스타를 써서 개봉한 팩만 사용한 스타의 25%를 돌려받습니다.
+
+**새 구단은 회복권 0장으로 시작합니다.** 일반 경기와 훈련에서는 지급하지 않습니다. 승격 또는 1부 우승으로 시즌을 마칠 때 회복권이 한 장도 없으면 1장을 받습니다. 3,900원 스타트 팩에는 1장이 들어 있습니다. 구급 키트와 메디컬 세트로 각각 1장과 4장을 구입할 수 있습니다. 모든 결제는 모의 결제입니다.
+
+[![스타트 팩 구성과 시즌 회복권 안내](guide/benefits.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#club-store)
+
+구단 96개가 스타를 한 번도 쓰지 않고 12시즌씩 치른 모의 경기에서 **창단 스타 420개가 그대로 유지됐습니다**. 47,592경기에서 경기 보상으로 받은 회복권은 0장입니다. 승격과 1부 우승으로 시즌을 마칠 때 699장이 지급돼 구단당 한 시즌 평균 0.61장을 받았습니다.
+
+[리그별 팀 OVR과 운영비](guide/FootballDay-FreePlay.md) · [1,152시즌 CSV](guide/FootballDay-FreePlay.csv) · [경기 조작과 테스트 기록](guide/FootballDay-Gameplay.md)
+
+[이전 경기 영상 · 42초](https://kickoff-star.kmlist.chatgpt.site/fd-match.mp4?v=0240) · [이전 영상 고화질 · 1080p](https://kickoff-star.kmlist.chatgpt.site/download/v0.24.0/FootballDay-Match-023.mp4)
 
 ### 온라인 1대1
 
-[선수 체형과 박수 동작 12초](https://kickoff-star.kmlist.chatgpt.site/fd-players.mp4?v=0231) · [친구와 대전하는 방법](https://kickoff-star.kmlist.chatgpt.site/?v=0231#online)
+[선수 체형과 박수 동작 12초](https://kickoff-star.kmlist.chatgpt.site/fd-players.mp4?v=0240) · [친구와 대전하는 방법](https://kickoff-star.kmlist.chatgpt.site/?v=0240#online)
 
-일반판과 Lite판 모두 **0.23.1**으로 설치하세요. 시작 화면 왼쪽 위의 **온라인 → 친구 방 만들기**를 누르고 상대에게 여섯 자리 코드를 알려 주세요. 초대한 친구는 **코드로 입장**을 선택합니다. 대여 구단으로도 뛸 수 있습니다.
+일반판과 Lite판 모두 **0.24.0**으로 설치하세요. 시작 화면 왼쪽 위의 **온라인 → 친구 방 만들기**를 누르고 상대에게 여섯 자리 코드를 알려 주세요. 초대한 친구는 **코드로 입장**을 선택합니다. 대여 구단으로도 뛸 수 있습니다.
 
 맞대결 화면에 내 팀과 상대 팀의 준비율이 따로 나옵니다. 한쪽이 먼저 준비되면 경기장을 그리는 작업을 잠시 쉬고 상대를 기다립니다. 양 팀이 준비를 확인하고 카운트다운을 마쳐야 경기가 시작됩니다. 상대가 멈췄거나 직접 연결할 수 없으면 안내 후 로비로 돌아갑니다.
 
-[![양 팀의 경기 준비율과 공격 방향](guide/kickoff.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0231#online)
+[![양 팀의 경기 준비율과 공격 방향](guide/kickoff.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#online)
 
 경기 입력과 동기화 데이터는 두 기기 사이에서 WebRTC로 직접 보냅니다. **상대와 IP 주소를 공유합니다.** 연결이 끊어지면 직접 다시 연결합니다. 공유기나 통신망에서 직접 연결을 막으면 경기를 시작하거나 계속할 수 없습니다. 다른 네트워크에서 시도해 주세요.
 
@@ -58,7 +75,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 **연습장 → 일대일 슛**에서 두 번째와 네 번째 기회를 노려 보세요. 골키퍼가 달려올 때 슛 버튼을 위로 밀었다 놓으면 칩슛입니다. 원래 자리로 돌아와 놓으면 일반 슛입니다. 경기 진행 속도는 빌드 38에서 3% 더 낮췄습니다.
 
-[새 슛 조작 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0231#matchday)
+[새 슛 조작 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0240#matchday)
 
 **우리 진영에서는 걷어내기**로 바뀝니다. 골킥은 ‘골킥’, 스로인은 ‘던지기’, 골키퍼가 발에 공을 두고 있을 때는 ‘배급’이 표시됩니다. 공을 받을 때는 받는 쪽을 기준으로 안내합니다.
 
@@ -80,7 +97,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 - **스로인**　상대가 던진 공이 라인을 넘기 전에 우리 스로인으로 바뀌던 오류를 고쳤습니다. 공이 들어온 뒤 다시 나가면 마지막 터치를 기준으로 판정합니다.
 - **동작**　첫 터치 후 디딤발을 회수하는 동작과 수비수가 뒤로 뛰기 시작할 때의 방향 전환을 다듬었습니다.
 
-[슈팅, 프리킥, 진영 교대, 스로인을 장면별로 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0231#matchday)
+[슈팅, 프리킥, 진영 교대, 스로인을 장면별로 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0240#matchday)
 
 ### 드리블과 마무리
 
@@ -88,7 +105,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 | 일반 드리블 · 입력 후 0.39초 | 전력 질주 · 입력 후 0.39초 |
 |---|---|
-| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0231#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0231#turn) |
+| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0240#turn) |
 
 **프리킥과 페널티킥, 컵 승부차기**에서는 키커 뒤에서 스틱 좌우로 코스, 위아래로 높이를 정합니다. 방향을 유지한 채 슛을 놓고, 발에 공이 닿을 때 좌우로 새로 움직여 회전을 주세요. 크로스할 때 오른쪽을 유지하면 공이 오른쪽으로 나갔다가 왼쪽으로 휘어 들어옵니다.
 
@@ -110,7 +127,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 |---|---|
 | [![최고 속도, 가속도와 드리블 속도 등 24개 항목](guide/attributes.webp)](guide/attributes.webp) | [![골키퍼의 반응 속도, 펀트, 위치 선정, 다이빙 범위 등 24개 항목](guide/keeper.webp)](guide/keeper.webp) |
 
-**골키퍼**가 슛을 준비할 때 무게중심을 낮춥니다. 가까운 낮은 슛에는 발을 뻗고, 손이 닿는 높은 공은 두 손으로 잡습니다. 몸을 날려도 간신히 닿는 코스에서는 한 손으로 옆으로 쳐냅니다. 착지 후 다시 일어서서 다음 슛에 대비합니다. 다이빙 범위를 누르면 시간별 도달 거리가, 연속 선방을 누르면 자세 회복 시간이 나옵니다. 선방 뒤 위치가 갑자기 바뀌던 동작과 헤딩 직후 착지, 몸을 돌릴 때의 디딤발도 다듬었습니다.
+슛이 들어오면 **골키퍼**가 무게중심을 낮춥니다. 낮은 공에는 발을 뻗고, 높이와 속도에 따라 캐치와 펀칭, 손바닥으로 쳐내기를 선택합니다. 골키퍼가 놓친 공은 공격수와 수비수 모두 먼저 달려들 수 있습니다. 선수 정보의 연속 선방 항목에서 제자리와 다이빙 후 자세 회복 시간을 비교해 보세요.
 
 **패스**를 위로 밀어 크로스를 올리거나 **스루패스**를 위로 밀어 수비수 머리 위로 넘겨 보세요. 일반 경기에서 **전술 분석**을 열고 패스를 선택하면 실제 궤적과 최고점, 소요 시간을 볼 수 있습니다. 동료를 겨냥하지 않고 발이나 머리로 걷어낸 공은 패스 성공률에서 제외합니다.
 
@@ -118,7 +135,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 ### 포메이션과 경기 속도
 
-- v0.21.0에서 경기 속도를 **3%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 0.23.0부터 경기 규칙 29를 사용합니다.
+- v0.21.0에서 경기 속도를 **3%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 0.24.0부터 경기 규칙 30을 사용합니다.
 - 라인업에서 [12가지 포메이션](https://kickoff-star.kmlist.chatgpt.site/#tactics)을 미리 보고 **전술 적용**을 누르세요. 이전 저장 데이터는 기존 포메이션을 유지합니다. 경기 중 바꾼 전술은 그 경기만 사용합니다.
 - 킥오프 스타에서 **풋볼데이 : 3D 온라인 축구**로 이름이 바뀌었습니다. 타이틀에서 새 인트로를 다시 볼 수 있습니다. Android에서 기존 앱을 삭제하지 않고 업데이트하면 구단을 이어서 플레이할 수 있습니다.
 
@@ -132,7 +149,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 ### 무과금 구단 운영
 
-이전 빌드에서 무료 보상만 쓴 96개 구단의 12시즌 모의 경기에서 96개 모두 1부에 진입했습니다. 1부 645시즌의 경기 직전 평균 팀 OVR은 **93.3**이었습니다. 광고는 한 구단의 기록을 편집한 예시입니다. 팩 추첨과 운영 방식에 따라 실제 결과는 달라집니다.
+모의 구단 96개 중 81개가 2032년에 처음 1부에 올랐고 나머지 15개도 2034년까지 진입했습니다. 1부에서 보낸 655시즌의 경기 직전 평균 팀 OVR은 **93.6**이었습니다. 7개 구단이 긴급 지원금을 받았습니다. 영입과 재계약 선택에 따라 결과는 달라집니다.
 
 [리그별 OVR과 재계약비](guide/FootballDay-FreePlay.md) · [총 1,152시즌 기록](guide/FootballDay-FreePlay.csv)
 
@@ -205,7 +222,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 **달리기와 방향 전환**　치고 나갈 때 상체가 먼저 기울고 뒤꿈치가 따라 올라옵니다. 공을 몰다가 꺾을 때는 디딤발 쪽으로 무게를 옮깁니다. 넓은 공간에서 뛰기 버튼을 빠르게 두 번 눌러 공을 길게 쳐 보세요.
 
-[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0231#turn)
+[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0240#turn)
 
 ![방향을 바꾸기 전 전력 질주](guide/sprint0.webp)
 
@@ -269,7 +286,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 
 | 상품 | 모의 가격 | 지급 내용 |
 | --- | --- | --- |
-| 스타트 팩 | 3,900원 | 구단당 한 번, 운영자금 9천만 원, 회복권 3장, 골드팩 1개 |
+| 스타트 팩 | 3,900원 | 구단당 한 번, 운영자금 9천만 원, 회복권 1장, 골드팩 1개 |
 | 월간 패스 | 5,900원 | 30일 동안 날짜별 운영자금 총 2억 원과 선수팩 11개 |
 | 구급 키트 | 300스타 | 회복권 1장, 운영자금 보너스 7,500만 원 |
 | 메디컬 세트 | 1,000스타 | 회복권 4장, 운영자금 보너스 3억 원 |
@@ -319,7 +336,7 @@ Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로
 | 침투 | 침투 | Q | LB |
 | 슛 | 방향 유지, 슛을 눌렀다가 떼기 | 방향키와 Space | 왼쪽 스틱과 B |
 | 칩슛 | 슛 버튼 위로 밀기 | Q와 Space | LB와 B |
-| 턴 | 턴 | E | RB |
+| 마르세유 턴 | 달리면서 방향과 회전 턴 | 방향키와 E | 왼쪽 스틱과 RB |
 | 수비 시 선수 전환 / 압박 | 전환 / 압박 | J / K | A / Y |
 | 태클 / 슬라이딩 | 태클 / 슬라이딩 | Space / L | B / X |
 | 시점 변경 | 오른쪽 위 카메라 | Tab | 오른쪽 스틱 누르기 |
