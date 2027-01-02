@@ -1,8 +1,12 @@
 # 풋볼데이 : 3D 온라인 축구
 
-[![풋볼데이 메인 화면](guide/title.webp)](https://kickoff-star.kmlist.chatgpt.site/)
+[![풋볼데이 남자 선수의 정면, 측면과 뒷모습](guide/match23.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0230#studio)
 
-[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0221#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
+[**선수 체형과 박수 동작 · 12초**](https://kickoff-star.kmlist.chatgpt.site/fd-players.mp4?v=0230) · [1080p 원본](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Players-023.mp4) · [장면 선택](https://kickoff-star.kmlist.chatgpt.site/?v=0230#studio)
+
+[**경기 장면 6개 골라 보기 · 42초**](https://kickoff-star.kmlist.chatgpt.site/?v=0230#highlights) · [720p 영상](https://kickoff-star.kmlist.chatgpt.site/fd-match.mp4?v=0230) · [1080p 영상](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Match-023.mp4) · [한국어 자막](https://github.com/kmlist39-sys/kickoff-star/blob/main/guide/FootballDay-Match-023.ko.vtt)
+
+[**일반 드리블과 질주의 180° 전환 비교**](https://kickoff-star.kmlist.chatgpt.site/?v=0230#turn) · [경기 조작과 세트피스](https://kickoff-star.kmlist.chatgpt.site/#matchday) · [측정 기록](guide/FootballDay-Gameplay.md)
 
 [**▶ 안드로이드 15초**](https://kickoff-star.kmlist.chatgpt.site/fd-15.mp4?v=0200)　[**▶ 무과금 구단과 온라인 1대1 · 30초**](https://kickoff-star.kmlist.chatgpt.site/fd-online.mp4?v=0200)　[세로 영상](https://kickoff-star.kmlist.chatgpt.site/fd-vertical.mp4?v=0200)　[게임 인트로 · 5초](https://kickoff-star.kmlist.chatgpt.site/fd-intro.mp4?v=0200)
 
@@ -10,23 +14,42 @@
 
 **윈저 로저스로 잉글랜드 6부에서 첫 시즌을 시작하세요.** 6개 리그의 가상 구단 120팀과 남자 선수 2,500명 중에서 내 구단의 24명을 구성합니다. 포메이션과 연봉, 잔여 계약, 체력과 부상을 관리하며 리그와 컵, 실시간 1대1 온라인 대전을 즐길 수 있습니다.
 
-[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 40](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.22.1) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
+[설치와 조작 안내](https://kickoff-star.kmlist.chatgpt.site/) · [안드로이드 빌드 41](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.23.0) · [이전 릴리스](https://github.com/kmlist39-sys/kickoff-star/releases)
 
-## 0.22.1 설치
+## 안드로이드 설치
 
-| 기기 | 다운로드 | 실행 방법 |
-| --- | --- | --- |
-| Android 7 이상 | [APK · 350.8 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.22.1/FootballDay-Test.apk) | ARM64 또는 x86-64 기기에서 설치하거나 기존 앱을 업데이트하세요. |
+| [일반판 APK · 354 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Test.apk) | [Lite 저사양판 APK · 323 MB](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Lite.apk) |
+|:---:|:---:|
+| [<img alt="일반판 QR" src="guide/android.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Test.apk) | [<img alt="Lite판 QR" src="guide/lite.png" width="194" height="194"/>](https://kickoff-star.kmlist.chatgpt.site/download/v0.23.0/FootballDay-Lite.apk) |
+| 근접 장면의 머리카락과 유니폼을 세밀하게 표현합니다. | 가벼운 선수 모델을 사용하고 저사양 설정으로 시작합니다. |
 
-[<img src="guide/android.png" alt="Android APK 설치 QR" width="228" height="228">](https://kickoff-star.kmlist.chatgpt.site/download/v0.22.1/FootballDay-Test.apk)
+안드로이드 7 이상, ARM64 또는 x86-64용입니다. **둘 중 하나를 골라 기존 앱 위에 설치하세요.** 두 버전은 구단을 공유합니다. 앱을 삭제하면 구단 기록이 사라질 수 있습니다. 환경 설정에서 화질을 바꿀 수 있고 경기 규칙은 같습니다. 디버그 서명한 테스트 빌드이며 모든 구입은 모의 결제입니다.
 
-휴대폰 카메라로 QR을 비추거나 이미지를 눌러 APK를 받으세요. [파일 검증용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.22.1/SHA256SUMS.txt)과 [배포 안내](https://github.com/kmlist39-sys/kickoff-star/tree/builds/v0.22.1)도 제공합니다.
+Android 16 에뮬레이터에서 이전판과 일반판, Lite판을 순서대로 업데이트한 뒤 구단과 백업을 확인했습니다. 같은 에뮬레이터에서 30초씩 측정한 경기 평균은 일반판 57.9fps, Lite판 59.4fps입니다. 실제 휴대폰 성능은 기기에 따라 달라집니다.
 
-기존 앱을 유지한 채 같은 서명의 새 버전으로 업데이트하면 구단 기록을 이어갈 수 있습니다. APK는 디버그 서명으로 만든 안드로이드 테스트 빌드입니다.
+[파일 확인용 SHA-256](https://github.com/kmlist39-sys/kickoff-star/blob/builds/v0.23.0/SHA256SUMS.txt) · [연결과 설치 안내](https://kickoff-star.kmlist.chatgpt.site/?v=0230#install)
 
-Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으로 업데이트하고 저장된 구단과 경기 조작을 확인했습니다. SwiftShader 환경에서는 화면이 비어 보일 수 있습니다. 온라인 대전은 양쪽 모두 v0.22.1으로 업데이트하세요.
+## 0.23.0 · 빌드 41
 
-## 0.22.1 · 빌드 40
+- **남자 선수의 체형과 동작**　어깨와 가슴에서 허리로 이어지는 선, 허벅지와 종아리, 유니폼의 핏을 조정했습니다. 선수의 키와 신체 능력, 포지션에 따라 체형이 달라집니다. 골 세리머니에서는 양손이 만날 때 어깨와 팔꿈치, 손목이 함께 움직입니다.
+- **공과 골문**　속도에 따른 공기 저항과 회전, 착지 후 마찰을 계산합니다. 높은 공을 받을 때 어깨를 먼저 열고, 골키퍼가 몸을 던질 때 양손으로 공을 감쌉니다. 빠른 슛이 골대를 스치면 닿은 지점에 따라 다른 방향으로 튑니다.
+- **경기장**　빛을 등진 선수의 윤곽과 유니폼 주름, 머리카락, 잔디와 관중석을 다듬었습니다. 기기 부하가 높아지면 3D 해상도를 먼저 조절합니다. 스코어와 조작 버튼의 해상도는 유지됩니다.
+
+| 3초 · 전력 질주 | 6초 · 가슴 앞 박수 | 9초 · 머리 위 박수 |
+|:---:|:---:|:---:|
+| [![질주](guide/sprint23.webp)](guide/sprint23.webp) | [![박수](guide/applause23.webp)](guide/applause23.webp) | [![환호](guide/ovation23.webp)](guide/ovation23.webp) |
+
+선수를 자세히 볼 수 있도록 경기 모델을 별도 카메라로 촬영했습니다. [GitHub에서 동작 영상 받기](guide/FootballDay-Players-023.mp4)
+
+### 온라인 1대1
+
+일반판과 Lite판 모두 **0.23.0**으로 설치하세요. 시작 화면 왼쪽 위의 **온라인 → 친구 방 만들기**를 누르고 상대에게 여섯 자리 코드를 알려 주세요. 초대한 친구는 **코드로 입장**을 선택합니다. 대여 구단으로도 뛸 수 있습니다.
+
+경기 입력과 동기화 데이터는 두 기기 사이에서 WebRTC로 직접 보냅니다. **상대와 IP 주소를 공유합니다.** 연결이 끊어지면 직접 다시 연결합니다. 공유기나 통신망에서 직접 연결을 막으면 경기를 시작하거나 계속할 수 없습니다. 다른 네트워크에서 시도해 주세요.
+
+매칭, 연결 정보 교환, 방 유지, 결과 확인과 순위표, 이적시장은 온라인 서비스를 이용합니다. 경기 통신을 전달하는 중계 경로는 없습니다.
+
+## 방향 슛과 칩슛
 
 **슛을 놓는 순간에 왼쪽 스틱으로 방향을 정합니다.** 와이드뷰에서는 위로 밀면 화면 위쪽 골대 모서리, 아래로 밀면 아래쪽 모서리를 노립니다. 중립은 중앙입니다. 강하게 차도 너무 멀리 빗나가지 않게 오차를 줄였습니다. 선수 능력, 거리와 타이밍에 따라 골대를 벗어날 수 있습니다.
 
@@ -36,9 +59,9 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 **연습장 → 일대일 슛**에서 두 번째와 네 번째 기회를 노려 보세요. 골키퍼가 달려올 때 슛 버튼을 위로 밀었다 놓으면 칩슛입니다. 원래 자리로 돌아와 놓으면 일반 슛입니다. 경기 진행 속도는 빌드 38에서 3% 더 낮췄습니다.
 
-[새 슛 조작 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0221#matchday)
+[새 슛 조작 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0230#matchday)
 
-**우리 진영에서는 걷어내기**로 바뀝니다. 골킥은 ‘골킥’, 스로인은 ‘던지기’, 골키퍼가 발에 공을 두고 있을 때는 ‘배급’이 표시됩니다. 공을 받을 때는 받는 쪽을 기준으로 안내합니다. 빌드 39와 40은 같은 경기 규칙 28을 사용합니다.
+**우리 진영에서는 걷어내기**로 바뀝니다. 골킥은 ‘골킥’, 스로인은 ‘던지기’, 골키퍼가 발에 공을 두고 있을 때는 ‘배급’이 표시됩니다. 공을 받을 때는 받는 쪽을 기준으로 안내합니다.
 
 ## 프리킥과 경기 재개
 
@@ -58,7 +81,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 - **스로인**　상대가 던진 공이 라인을 넘기 전에 우리 스로인으로 바뀌던 오류를 고쳤습니다. 공이 들어온 뒤 다시 나가면 마지막 터치를 기준으로 판정합니다.
 - **동작**　첫 터치 후 디딤발을 회수하는 동작과 수비수가 뒤로 뛰기 시작할 때의 방향 전환을 다듬었습니다.
 
-[슈팅, 프리킥, 진영 교대, 스로인을 장면별로 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0221#matchday)
+[슈팅, 프리킥, 진영 교대, 스로인을 장면별로 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0230#matchday)
 
 ### 드리블과 마무리
 
@@ -66,7 +89,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 | 일반 드리블 · 입력 후 0.39초 | 전력 질주 · 입력 후 0.39초 |
 |---|---|
-| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0221#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0221#turn) |
+| [![왼쪽으로 출발한 선수](guide/jog4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0230#turn) | [![디딤발로 속도를 줄인 선수](guide/sprint4.webp)](https://kickoff-star.kmlist.chatgpt.site/?v=0230#turn) |
 
 **프리킥과 페널티킥, 컵 승부차기**에서는 키커 뒤에서 스틱 좌우로 코스, 위아래로 높이를 정합니다. 방향을 유지한 채 슛을 놓고, 발에 공이 닿을 때 좌우로 새로 움직여 회전을 주세요. 크로스할 때 오른쪽을 유지하면 공이 오른쪽으로 나갔다가 왼쪽으로 휘어 들어옵니다.
 
@@ -96,7 +119,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 ### 포메이션과 경기 속도
 
-- v0.21.0에서 경기 속도를 **3%** 낮췄습니다. 온라인 대전과 리플레이에도 적용됩니다. 경기 규칙 28을 사용하는 상대와 대전합니다.
+- 경기 속도는 직전 버전과 같습니다. 온라인 대전은 경기 규칙 29를 사용합니다.
 - 라인업에서 [12가지 포메이션](https://kickoff-star.kmlist.chatgpt.site/#tactics)을 미리 보고 **전술 적용**을 누르세요. 이전 저장 데이터는 기존 포메이션을 유지합니다. 경기 중 바꾼 전술은 그 경기만 사용합니다.
 - 킥오프 스타에서 **풋볼데이 : 3D 온라인 축구**로 이름이 바뀌었습니다. 타이틀에서 새 인트로를 다시 볼 수 있습니다. Android에서 기존 앱을 삭제하지 않고 업데이트하면 구단을 이어서 플레이할 수 있습니다.
 
@@ -140,7 +163,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 - 킥오프 때 유효한 계약을 기준으로 연봉을 38회로 나눠 지급합니다. 마지막 경기도 포함하고 만료 후에는 지급을 멈춥니다. 영입할 때 표시되는 예상 급여도 같은 기준을 씁니다.
 - 온라인 판매는 현재 계약이 50경기 이상 남아 있어야 가능합니다. 미리 재계약한 기간은 더하지 않습니다. 출장 정지 중인 선수는 징계가 끝나야 판매할 수 있습니다.
-- 자동 연결 중 일시적으로 끊기면 중계를 유지하면서 양쪽 기기의 응답을 확인합니다. 두 기기 모두 안정되면 경기 중 한 번 직접 연결로 복귀합니다. 중계 전용 설정은 유지됩니다.
+- 직접 연결이 끊어지면 경기 시간을 멈추고 같은 방에서 다시 연결을 시도합니다.
 
 ## 2027 시즌 소개
 
@@ -183,7 +206,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 **달리기와 방향 전환**　치고 나갈 때 상체가 먼저 기울고 뒤꿈치가 따라 올라옵니다. 공을 몰다가 꺾을 때는 디딤발 쪽으로 무게를 옮깁니다. 넓은 공간에서 뛰기 버튼을 빠르게 두 번 눌러 공을 길게 쳐 보세요.
 
-[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0221#turn)
+[전력 질주 후 방향 전환을 한 장면씩 보기](https://kickoff-star.kmlist.chatgpt.site/?v=0230#turn)
 
 ![방향을 바꾸기 전 전력 질주](guide/sprint0.webp)
 
@@ -311,8 +334,7 @@ Android 16 GPU 가속 에뮬레이터에서 빌드 38에서 39를 거쳐 40으�
 
 ## 연결과 저장
 
-- **자동**은 두 기기의 직접 연결을 먼저 시도합니다. 이 과정에서 상대 기기와 IP 주소를 공유합니다. 직접 연결이 어려우면 중계로 전환됩니다.
-- **중계 전용**은 한 명만 선택해도 적용됩니다. 상대에게 IP 주소를 보여 주지 않습니다. 중계 경로와 통신 상태에 따라 지연이 달라집니다.
+- **직접 연결**은 두 기기가 IP 주소를 공유합니다. 직접 연결에 실패하면 안내 후 종료합니다.
 - 대전에는 구단 이름, 유니폼, 전술, 선발 및 후보 명단과 경기 입력이 쓰입니다. 구단 이름에 개인 정보를 넣지 마세요. 친구전과 빠른 대전을 완료하면 구단명과 선발 명단이 팀 구성표에 공개됩니다. 빠른 대전은 전적도 공개됩니다.
 - 커리어와 연습장은 오프라인에서도 이용할 수 있습니다. 저장 데이터는 기기에 보관됩니다. 광고와 유료 결제는 없습니다. 온라인 순위와 거래에는 설치별 임의 식별값을 사용합니다. 앱이나 구단을 삭제하면 남은 거래를 정산할 수 없으니 미리 매물을 회수하고 정산하세요. 구단 잔액은 기기 저장을 이용하므로 테스트용으로만 사용하세요.
 
